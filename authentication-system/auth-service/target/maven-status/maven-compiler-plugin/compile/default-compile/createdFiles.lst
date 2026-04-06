@@ -1,0 +1,8 @@
+com\mfa\auth\controller\AuthController.class
+com\mfa\auth\repository\UserRepository.class
+com\mfa\auth\service\AuthService.class
+com\mfa\auth\AuthApplication.class
+com\mfa\auth\service\OtpService.class
+com\mfa\auth\model\User.class
+com\mfa\auth\config\SecurityConfig.class
+main\java\com\mfa\auth\security\JwtUtil.class
